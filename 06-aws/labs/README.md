@@ -1,23 +1,41 @@
-Lab: Introduction to Linux Commands
-Objective
-The aim of this lab was to become more familiar with the Linux terminal and understand how to use basic commands to navigate directories, create files and manage folders.
-Commands Used
-Command	Purpose
-pwd	Display the current working directory.
-ls	List files and folders.
-cd	Move between directories.
-mkdir	Create a new folder.
-touch	Create a new file.
-cat	View the contents of a file.
-whoami	Display the current username.
-clear	Clear the terminal screen.
+# Labs
 
-Output
-I successfully navigated between directories, created a new folder and added a file inside the folder. I also used different commands to check my current location and view existing files.
-Challenges
-At first, I found remembering the different commands difficult, particularly when moving between directories. I overcame this by practising each command individually and using pwd to check my current location whenever I was unsure.
-What I Learned
-This lab helped me understand the basics of using the Linux terminal. I learned how to navigate the file system, create files and manage directories without relying on a graphical interface. I also became more confident using the command line and gained a better understanding of how Linux works.
+This section documents the practical labs I have completed, including the commands I used, challenges I faced and skills I developed.
 
-Only include the commands and experiences above if they match the lab you completed.
+## Completed Labs
 
+# Lab 1: Introduction to Linux Commands
+
+## Objective
+
+The aim of this lab was to become familiar with the Linux terminal and learn how to navigate directories, create files and manage folders using basic commands.
+
+## Commands Used
+
+| Command | Description |
+|---------|-------------|
+| `pwd` | Displays the current working directory. |
+| `ls` | Lists files and folders. |
+| `cd` | Changes the current directory. |
+| `mkdir` | Creates a new folder. |
+| `touch` | Creates a new file. |
+| `cat` | Displays the contents of a file. |
+| `whoami` | Displays the current username. |
+| `clear` | Clears the terminal screen. |
+
+## Output
+
+I successfully created files and folders, navigated between different directories and viewed file contents using the Linux terminal.
+
+## Challenges
+
+At first, I struggled to remember some of the commands and occasionally lost track of which directory I was working in. I overcame this by practising the commands and using `pwd` and `ls` to check my location and the available files.
+
+## What I Learned
+
+- How to navigate the Linux file system.
+- How to create and manage files and directories.
+- How to use basic Linux terminal commands.
+- The importance of checking my current directory before running commands.
+
+Overall, this lab helped me become more comfortable using the Linux terminal. I feel more confident working with the command line and look forward to developing these skills in future labs.
